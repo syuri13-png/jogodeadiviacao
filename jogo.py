@@ -5,6 +5,7 @@ print("********************************")
 print("Bem vindo ao jogo de Adivinhação")
 print("********************************")
 
+
 # geração de numero aleatório entre 1 e 50
 numerosecreto = random.randrange(1, 51)
 totaldetentativas = 0
