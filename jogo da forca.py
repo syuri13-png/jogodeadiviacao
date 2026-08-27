@@ -1,5 +1,5 @@
 import random
-from desenhojogo import desenhar_forca, mensagem_perdedor, mensagem_vencedor
+from desenhar_forca import desenhar_forca, mensagem_perdedor, mensagem_vencedor
 
 def jogar():
     # Jogo da forca
